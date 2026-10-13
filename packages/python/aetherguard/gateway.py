@@ -17,6 +17,8 @@ from .policy import conservative_policy
 from .errors import InvariantViolationError
 from .alerts import WebhookAlertManager, AlertLevel
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("aetherguard.gateway")
 
 
